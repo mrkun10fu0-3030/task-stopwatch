@@ -11,7 +11,7 @@ let elapsedMs = 0;
 let isRunning = false
 
 function timeToString(millis) {
-    const ms = millis % 10;
+    const ms = Math.floor(millis / 100) % 10;
     const s = Math.floor(millis / 1000) % 60;
     const m = Math.floor(millis / 1000 / 60) % 60;
     const h = Math.floor(millis / 1000 / 60 /60) % 60
